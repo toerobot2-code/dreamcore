@@ -1,0 +1,18 @@
+{
+  "type": "dreamcore:drowned_pool",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "dreamcore:drowned_pool",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:white_concrete", "height": 2 },
+        { "block": "minecraft:light_blue_concrete", "height": 1 },
+        { "block": "minecraft:water", "height": 5 }
+      ]
+    }
+  }
+}

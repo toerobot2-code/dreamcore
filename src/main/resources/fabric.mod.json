@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "dreamcore",
+  "version": "${version}",
+  "name": "Dreamcore",
+  "description": "Two eerie, nostalgic dreams. Craft a Dream Pillow, use it, and drift away.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.dreamcore.DreamcoreMod"] },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

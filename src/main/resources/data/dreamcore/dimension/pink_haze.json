@@ -1,0 +1,17 @@
+{
+  "type": "dreamcore:pink_haze",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "dreamcore:pink_haze",
+      "features": false,
+      "lakes": false,
+      "structure_overrides": [],
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:white_concrete", "height": 4 },
+        { "block": "minecraft:pink_concrete", "height": 1 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:light_blue_wool" },
+    { "item": "minecraft:light_blue_wool" },
+    { "item": "minecraft:feather" },
+    { "item": "minecraft:phantom_membrane" }
+  ],
+  "result": { "item": "dreamcore:blue_dream_pillow" }
+}
